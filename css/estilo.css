@@ -1,0 +1,62 @@
+/* cabeçalho */
+.navbar {
+    background-color: #24265d !important;
+}
+
+.navbar-brand {
+    color: #acdafa !important;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+    margin-left: 15px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f68712 !important;
+}
+
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.5em;
+}
+
+
+
+/*cards*/
+.fixed-height-image {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-text {
+    flex-grow: 1;
+}
+
+.mt-auto {
+    margin-top: auto !important;
+}
+
+
+
+
+
+
+
+

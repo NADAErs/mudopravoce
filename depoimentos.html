@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MundoParaVocê</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/depoimentos.css">
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand logo-container" href="index.html">
+            <span class="logo-text">MUNDOPRAVOCÊ</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="pacotes.html">Pacotes de Viagem</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="destinos.html">Destinos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="hoteis.html">Hotéis/Parceiros</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="depoimentos.html">Depoimentos de Clientes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sobre.html">Sobre Nós</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contato.html">Contato</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container">
+    <div id="depoimentos-container" class="depoimento-container">
+    </div>
+
+    <div class="comment-form">
+        <h3>Deixe seu Depoimento</h3>
+        <form id="comment-form">
+            <div class="form-group">
+                <label for="nome">Seu Nome:</label>
+                <input type="text" class="form-control" id="nome" required>
+            </div>
+            <div class="form-group">
+                <label for="foto">Sua Foto:</label>
+                <input type="file" class="form-control-file" id="foto" accept="image/*" required>
+                <img id="avatar-preview" src="#" alt="Pré-visualização da Foto" class="comment-form-avatar-preview" style="display: none;">
+            </div>
+            <div class="form-group">
+                <label for="depoimento">Seu Depoimento:</label>
+                <textarea class="form-control" id="depoimento" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="destino">Destino da Viagem:</label>
+                <input type="text" class="form-control" id="destino" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar Depoimento</button>
+        </form>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

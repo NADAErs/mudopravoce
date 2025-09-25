@@ -1,0 +1,76 @@
+body {
+    margin: 0; /* Reset para garantir o centralizamento correto */
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    min-height: 100vh; /* Garante que ocupa a altura total da tela */
+    background-color: #f4f4f4; /* Cor de fundo para destacar o elemento */
+    font-family: sans-serif;
+}
+
+.container-centralizado {
+    width: 90%; /* Largura máxima para não ocupar toda a tela em dispositivos maiores */
+    max-width: 400px; /* Largura máxima desejada para o formulário */
+}
+
+.novo-depoimento-mini {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: 1px solid #ddd;
+    text-align: center; /* Centraliza o conteúdo interno */
+}
+
+.novo-depoimento-mini h2 {
+    color: #555;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.novo-depoimento-form-mini {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-grupo-mini {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-grupo-mini label {
+    color: #777;
+    font-size: 0.8rem;
+    margin-bottom: 3px;
+    text-align: left;
+}
+
+.input-mini,
+.textarea-mini {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.textarea-mini {
+    resize: vertical;
+    min-height: 40px;
+}
+
+.enviar-mini {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+    align-self: flex-end; /* Alinha o botão à direita */
+}
+
+.enviar-mini:hover {
+    background-color: #0056b3;
+}

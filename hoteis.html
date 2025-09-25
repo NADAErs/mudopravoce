@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MundoParaVocê</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/hoteis.css">
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand logo-container" href="index.html">
+      <span class="logo-text">MUNDOPRAVOCÊ</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="pacotes.html">Pacotes de Viagem</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="destinos.html">Destinos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="hoteis.html">Hotéis/Parceiros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="depoimentos.html">Depoimentos de Clientes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="sobre.html">Sobre Nós</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contato.html">Contato</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+
+
+
+
+
+
+<div class="container">
+  <div class="cadastro-card">
+    <h2>Cadastrar Hotel/Parceiro</h2>
+    <form id="cadastro-form">
+      <div class="form-group">
+        <label for="nome">Nome do Hotel/Parceiro:</label>
+        <input type="text" class="form-control" id="nome" required>
+      </div>
+      <div class="form-group">
+        <label for="descricao">Descrição do Hotel:</label>
+        <textarea class="form-control" id="descricao" rows="4" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="localizacao">Localização:</label>
+        <input type="text" class="form-control" id="localizacao" required>
+      </div>
+      <div class="form-group">
+        <label for="preco_medio">Preço Médio:</label>
+        <div class="input-group">
+          <div class="input-group-prepend">
+            <span class="input-group-text">R$</span>
+          </div>
+          <input type="number" class="form-control" id="preco_medio" min="0" step="0.01" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="servicos">Serviços Oferecidos (separados por vírgula):</label>
+        <textarea class="form-control" id="servicos" rows="3"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="imagem">Imagem do Hotel/Parceiro:</label>
+        <input type="file" class="form-control-file" id="imagem" accept="image/*" required>
+        <div class="preview-container">
+          <img id="imagem-preview" src="#" alt="Pré-visualização da Imagem" class="preview-image" style="display: none;">
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary">Cadastrar</button>
+    </form>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

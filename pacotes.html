@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MundoParaVocê</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/pacotes.css">
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand logo-container" href="index.html">
+      <span class="logo-text">MUNDOPRAVOCÊ</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="pacotes.html">Pacotes de Viagem</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="destinos.html">Destinos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="hoteis.html">Hotéis/Parceiros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="depoimentos.html">Depoimentos de Clientes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="sobre.html">Sobre Nós</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contato.html">Contato</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!--<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">-->
+<!--  <div class="carousel-inner">-->
+<!--    <div class="carousel-item active">-->
+<!--      <img src="img/bannerpacotes.png" class="d-block w-100" alt="...">-->
+<!--    </div>-->
+<!--  </div>-->
+<!--</div>-->
+
+
+
+<br>
+
+
+
+
+
+
+
+
+
+<div class="container">
+
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="package-card">
+        <img src="img/rioebuzios.jpg" alt="Rio e Búzios">
+        <div class="package-card-body">
+          <h5 class="package-title">Aventura no Rio e Búzios</h5>
+          <p class="package-description">Explore as belezas naturais e a cultura vibrante do Rio de Janeiro e desfrute das praias paradisíacas de Búzios.</p>
+          <p class="package-details"><strong>Destinos:</strong> Rio de Janeiro, Búzios</p>
+          <p class="package-details"><strong>Duração:</strong> 7 dias, 6 noites</p>
+          <p class="package-price">R$ 1250.00 <small>/ por pessoa</small></p>
+          <div class="package-actions">
+            <button class="btn btn-outline-primary btn-sm">Ver Detalhes</button>
+            <button class="btn btn-success btn-sm ml-2">Reservar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="package-card">
+        <img src="https://via.placeholder.com/800x400/28a745/FFFFFF?Text=Nordeste" alt="Nordeste">
+        <div class="package-card-body">
+          <h5 class="package-title">Descobrindo o Nordeste: Praias e História</h5>
+          <p class="package-description">Uma jornada inesquecível pelas praias exuberantes e cidades históricas do Nordeste brasileiro.</p>
+          <p class="package-details"><strong>Destinos:</strong> Salvador, Porto de Galinhas</p>
+          <p class="package-details"><strong>Duração:</strong> 10 dias, 9 noites</p>
+          <p class="package-price">R$ 1890.50 <small>/ por pessoa</small></p>
+          <div class="package-actions">
+            <button class="btn btn-outline-primary btn-sm">Ver Detalhes</button>
+            <button class="btn btn-success btn-sm ml-2">Reservar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="package-card">
+        <img src="https://via.placeholder.com/800x400/dc3545/FFFFFF?Text=Amazonia" alt="Amazônia">
+        <div class="package-card-body">
+          <h5 class="package-title">Imersão na Natureza da Amazônia</h5>
+          <p class="package-description">Aventure-se na maior floresta tropical do mundo, conheça sua fauna e flora únicas.</p>
+          <p class="package-details"><strong>Destinos:</strong> Manaus, Selva Amazônica</p>
+          <p class="package-details"><strong>Duração:</strong> 5 dias, 4 noites</p>
+          <p class="package-price">R$ 999.99 <small>/ por pessoa</small></p>
+          <div class="package-actions">
+            <button class="btn btn-outline-primary btn-sm">Ver Detalhes</button>
+            <button class="btn btn-success btn-sm ml-2">Reservar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<div class="card">
+  <div class="card-header">
+    <h5>Cadastrar Novo Pacote</h5>
+  </div>
+  <div class="card-body">
+    <form>
+      <div class="form-group">
+        <label for="imagemPacote">Anexar Imagem</label>
+        <input type="file" class="form-control-file" id="imagemPacote">
+      </div>
+      <div class="form-group">
+        <label for="nomePacote">Nome do Pacote</label>
+        <input type="text" class="form-control" id="nomePacote" placeholder="Digite o nome do pacote">
+      </div>
+      <div class="form-group">
+        <label for="descricaoPacote">Descrição do Pacote</label>
+        <textarea class="form-control" id="descricaoPacote" rows="3" placeholder="Digite a descrição do pacote"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="destinosIncluidos">Destinos Incluídos</label>
+        <input type="text" class="form-control" id="destinosIncluidos" placeholder="Ex: Rio de Janeiro, Búzios">
+      </div>
+      <div class="form-group">
+        <label for="duracaoViagem">Duração da Viagem</label>
+        <input type="text" class="form-control" id="duracaoViagem" placeholder="Ex: 7 dias, 5 noites">
+      </div>
+      <div class="form-group">
+        <label for="precoPacote">Preço</label>
+        <div class="input-group">
+          <div class="input-group-prepend">
+            <span class="input-group-text">R$</span>
+          </div>
+          <input type="number" class="form-control" id="precoPacote" placeholder="Digite o preço">
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Salvar Pacote</button>
+    </form>
+  </div>
+</div>
+
+
+
+
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

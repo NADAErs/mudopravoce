@@ -1,0 +1,146 @@
+/* cabeçalho */
+.navbar {
+    background-color: #24265d !important;
+}
+
+.navbar-brand {
+    color: #acdafa !important;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+    margin-left: 15px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f68712 !important;
+}
+
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.5em;
+}
+
+
+
+
+
+
+
+.jumbotron h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.jumbotron p {
+    font-size: 1.5rem;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #343a40;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.section-title p {
+    color: #6c757d;
+}
+
+.team-member {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.team-member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.team-member h5 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 0.25rem;
+}
+
+.team-member p {
+    color: #6c757d;
+    font-size: 1rem;
+}
+
+.values-item {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.values-item i {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 1rem;
+}
+
+.values-item h6 {
+    font-weight: bold;
+    color: #343a40;
+    margin-bottom: 0.5rem;
+}
+
+.values-item p {
+    color: #6c757d;
+}
+
+.contact-info {
+    text-align: center;
+    margin-top: 3rem;
+    padding: 30px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+}
+
+.contact-info h3 {
+    color: #343a40;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info p {
+    color: #6c757d;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,333 @@
+/* cabeçalho */
+.navbar {
+    background-color: #24265d !important;
+}
+
+.navbar-brand {
+    color: #acdafa !important;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+    margin-left: 15px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f68712 !important;
+}
+
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    font-size: 1.5em;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.jumbotron {
+    background-image: url('https://via.placeholder.com/1200x400/28a745/ffffff?Text=Pacotes+de+Viagem'); /* Substitua pela sua imagem */
+    background-size: cover;
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+    margin-bottom: 0;
+}
+
+.jumbotron h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.filter-bar {
+    background-color: #fff;
+    padding: 20px;
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 30px;
+}
+
+.filter-bar label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.package-grid {
+    padding: 30px 0;
+}
+
+.package-card {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+    background-color: #fff;
+}
+
+.package-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.package-body {
+    padding: 20px;
+}
+
+.package-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #007bff;
+}
+
+.package-details {
+    margin-bottom: 15px;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.package-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #28a745;
+    margin-bottom: 15px;
+}
+
+.btn-primary-custom {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+
+.btn-primary-custom:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.pagination-container {
+    margin-top: 30px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+/* Cores Primárias para Customização */
+:root {
+    --primary-color: #007bff; /* Azul */
+    --secondary-color: #6c757d; /* Cinza */
+    --accent-color: #28a745; /* Verde */
+    --text-color: #343a40; /* Cinza Escuro */
+    --background-color: #f8f9fa; /* Cinza Claro */
+    --card-background-color: #fff; /* Branco para os cards */
+    --card-border-color: #dee2e6; /* Borda dos cards */
+}
+
+/* Aplicação das Cores (Você pode alterar as variáveis acima) */
+.package-grid {
+    background-color: var(--background-color);
+    padding: 30px 0;
+}
+
+.package-card {
+    border: 1px solid var(--card-border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+    background-color: var(--card-background-color);
+    display: flex; /* Para alinhar o conteúdo verticalmente */
+    flex-direction: column; /* Coloca os itens em coluna */
+    height: 100%; /* Garante que todos os cards tenham a mesma altura */
+}
+
+.package-card img {
+    width: 100%;
+    height: 200px; /* Altura fixa para todas as imagens */
+    object-fit: cover; /* Preenche o espaço mantendo a proporção, pode cortar */
+}
+
+.package-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* O corpo cresce para ocupar o espaço restante */
+}
+
+.package-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.package-details {
+    margin-bottom: 15px;
+    color: var(--secondary-color);
+    font-size: 0.9rem;
+    flex-grow: 1; /* Empurra o preço e o botão para baixo */
+}
+
+.package-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.btn-primary-custom {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #fff;
+    align-self: flex-start; /* Alinha o botão à esquerda por padrão */
+}
+
+.btn-primary-custom:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+
+
+
+
+
+
+
+
+/*!* CSS para mudar as cores das palavras nos cards de pacote *!*/
+
+/*.package-card .package-title {*/
+/*    color: #373434; !* Cor laranja para o título do pacote *!*/
+/*}*/
+
+/*.package-card .package-details {*/
+/*    color: #555555; !* Cor cinza mais escura para os detalhes do pacote *!*/
+/*}*/
+
+/*.package-card .package-price {*/
+/*    color: #ff6f00; !* Cor verde escura para o preço do pacote *!*/
+/*}*/
+
+/*.package-card .btn-primary-custom {*/
+/*    color: #ffffff; !* Cor branca para o texto do botão *!*/
+/*    background-color: #1b4d65; !* Cor azul clara para o fundo do botão *!*/
+/*    border-color: #1b4d65; !* Cor azul clara para a borda do botão *!*/
+/*}*/
+
+/*.package-card .btn-primary-custom:hover {*/
+/*    color: #ffffff; !* Cor branca para o texto do botão no hover *!*/
+/*    background-color: #008bcc; !* Cor azul um pouco mais escura para o fundo do botão no hover *!*/
+/*    border-color: #008bcc; !* Cor azul um pouco mais escura para a borda do botão no hover *!*/
+/*}*/
+
+
+
+
+
+.form-container {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card {
+    width: 100%;
+    max-width: 600px;
+    margin: 30px auto;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden; /* Para garantir que o border-radius funcione com a imagem de fundo */
+}
+
+.card-header {
+    background-color: #24265d; /* Azul primário do Bootstrap */
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    border-bottom: none;
+    border-radius: 10px 10px 0 0;
+}
+
+.card-body {
+    padding: 20px;
+    background-color: #f8f9fa; /* Cinza claro */
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #343a40; /* Cinza escuro */
+}
+
+.form-control {
+    border-radius: 5px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.btn-primary {
+    background-color: #f68712; /* Verde sucesso */
+    border-color: #28a745;
+    border-radius: 5px;
+}
+
+.btn-primary:hover {
+    background-color: #f68712;
+    border-color: #1e7e34;
+}
+
+.input-group-text {
+    background-color: #e9ecef;
+    color: #495057;
+    border: 1px solid #ced4da;
+    border-radius: 5px 0 0 5px;
+}
